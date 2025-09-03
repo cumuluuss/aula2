@@ -67,6 +67,16 @@ input:focus {
   box-shadow: 0 0 5px rgba(0,123,255,0.3);
 }
 
+input.invalid {
+  border-color: #dc3545;
+  box-shadow: 0 0 5px rgba(220,53,69,0.3);
+}
+
+input.valid {
+  border-color: #28a745;
+  box-shadow: 0 0 5px rgba(40,167,69,0.3);
+}
+
 .button-group {
   display: flex;
   gap: 10px;
