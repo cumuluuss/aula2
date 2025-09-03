@@ -1,5 +1,5 @@
 class Turmas{
-  constructor (nome, matricula, turma){
+  constructor (nome, matricula, turma, professor){
     this.turma = turma;
     this.nome = nome;
     this.matricula = matricula;
