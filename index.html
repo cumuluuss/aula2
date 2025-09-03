@@ -14,6 +14,7 @@
   <script src="turmas.js"></script>
   <script src="sistema.js"></script>
   <script src="executar.js"></script>
+  <script src="jogodavelha.js"></script>
   <div class="container">
     <div class="form-section">
       <h2>📚 Sistema Escola</h2>
@@ -65,7 +66,27 @@
         <div id="nomeMatricula"></div>
       </div>
     </div>
-  </div>  
+  </div>
+
+  <!-- Jogo da Velha -->
+  <div class="tic-tac-toe-container">
+    <div class="game-header">
+      <h3>🎮 Jogo da Velha</h3>
+      <div id="game-status">Vez do jogador X</div>
+    </div>
+    <div class="game-board">
+      <div class="cell" id="cell-0" onclick="makeMove(0)"></div>
+      <div class="cell" id="cell-1" onclick="makeMove(1)"></div>
+      <div class="cell" id="cell-2" onclick="makeMove(2)"></div>
+      <div class="cell" id="cell-3" onclick="makeMove(3)"></div>
+      <div class="cell" id="cell-4" onclick="makeMove(4)"></div>
+      <div class="cell" id="cell-5" onclick="makeMove(5)"></div>
+      <div class="cell" id="cell-6" onclick="makeMove(6)"></div>
+      <div class="cell" id="cell-7" onclick="makeMove(7)"></div>
+      <div class="cell" id="cell-8" onclick="makeMove(8)"></div>
+    </div>
+    <button class="reset-btn" onclick="resetGame()">🔄 Reiniciar</button>
+  </div>
 </body>
 
 </html>
