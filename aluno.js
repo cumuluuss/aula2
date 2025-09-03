@@ -9,7 +9,8 @@ calcularMedia(){
 }
   exibir(){
    let m = this.calcularMedia();
-    let resp= "Nome: "+this.nome+"<br>Media: "+m;
+   let sit = this.situacao();
+    let resp= "Nome: "+this.nome+"<br>Media: "+m+"<br>Situação: "+sit;
     document.getElementById("resultado").innerHTML = resp;
   }
   situacao(){
@@ -19,6 +20,9 @@ calcularMedia(){
     }
     if(m >= 3 && m <6){
       return "Recuperação";
+    }
+    if(m < 3){
+      return "Reprovado";
     }
   }
 }
