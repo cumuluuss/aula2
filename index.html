@@ -9,14 +9,24 @@
 </head>
 
 <body>
-  media<br>
-  <script src="script.js"></script>
-  Nota 1: <input type="text" id="nota1" /><br />
-  Nota 2: <input type="text" id="nota2" /><br />
-  <button onclick="calcularMedia()">Calcular Média</button><br/>
-  <p id = "resultado"></p>
   
-  
+  <script src="aluno.js"></script>
+  <script src="sistema.js"></script>
+  <script src="executar.js"></script>
+  <div class="container">
+  <b>Sistema Escola</b> <br>
+  Nome <input id="nome" type="text"> <br>
+
+  Nota 1 <input id="n1" type="text"> <br>
+  Nota 2 <input id="n2" type="text"> <br>
+  <button onclick="executar()">Calcular</button>
+
+    <div>
+    <br>
+    Média <p id="resultado"></p>
+    </div>
+  </div>  
 </body>
 
 </html>
+
