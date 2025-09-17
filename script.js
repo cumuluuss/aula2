@@ -35,5 +35,8 @@ function estado(media){
     return "Reprovado";
   }
 }
+function SepararSituação(){
+  let aprovados =
+}
 
 

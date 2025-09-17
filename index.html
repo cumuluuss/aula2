@@ -6,67 +6,55 @@
   <meta name="viewport" content="width=device-width">
   <title>replit</title>
   <link href="style.css" rel="stylesheet" type="text/css" />
+  <link href="styleabas.css" rel="stylesheet" type="text/css" />
+  <script src="Turma.js">  </script>
 </head>
 
 <body>
   
-  <script src="aluno.js"></script>
-  <script src="turmas.js"></script>
-  <script src="sistema.js"></script>
-  <script src="executar.js"></script>
+  <script src="Aluno.js"></script>
+  <script src="sistema.js">  </script>
+  <script src="abas.js"></script>
   <div class="container">
-    <div class="form-section">
-      <h2>📚 Sistema Escola</h2>
-      
-      <div class="form-group">
-        <label>Nome:</label>
-        <input id="nome" type="text" placeholder="Digite o nome do aluno" oninput="validarNome(this)">
-      </div>
-      
-      <div class="form-group">
-        <label>Matrícula:</label>
-        <input id="matricula" type="text" placeholder="Digite a matrícula" oninput="validarMatricula(this)">
-      </div>
-      
-      <div class="form-group">
-        <label>Turma:</label>
-        <input id="turma" type="text" placeholder="Digite a turma" oninput="validarTurma(this)">
-      </div>
-      
-      <div class="form-group">
-        <label>Professor:</label>
-        <input id="professor" type="text" placeholder="Digite o nome do professor" oninput="validarProfessor(this)">
-      </div>
-      
-      <div class="form-group">
-        <label>Nota 1:</label>
-        <input id="n1" type="number" placeholder="0.0" step="0.1" min="0" max="10" oninput="validarNota(this)">
-      </div>
-      
-      <div class="form-group">
-        <label>Nota 2:</label>
-        <input id="n2" type="number" placeholder="0.0" step="0.1" min="0" max="10" oninput="validarNota(this)">
-      </div>
-      
-      <div class="button-group">
-        <button onclick="executar()">📊 Calcular</button>
-        <button onclick="limparCampos()">🧹 Limpar</button>
-      </div>
-    </div>
+    <h1>Sistema Escola</h1>
+    
+    
+    <div>
+      <br>
+      Média
+      <!-- Abas  -->
+      <div class="tab">
+        <button class="tablinks" onclick="abrirAbas(event, 'Turma1')" id="defaultOpen">Cadastro</button>
+        <button class="tablinks" onclick="abrirAbas(event,'Turma2')">Listagem</button>
 
-    <div class="results-section">
-      <div class="result-card">
-        <h3>📈 Resultado Individual</h3>
-        <div id="resultado"></div>
       </div>
-      
-      <div class="result-card">
-        <h3>👥 Turmas Formadas</h3>
-        <div id="nomeMatricula"></div>
+      <!-- Conteudo da aba -->
+      <div id="Turma1" class="tabcontent"><!--o id deve ser igual aa id em abrirAbas-->
+        <h3>Cadastro</h3>
+        <div class="cadasatro">
+          <b>Sistema Escola</b> <br>
+          Nome <input id="nome" type="text"> <br>
+
+          Nota 1 <input id="n1" type="text"> <br>
+          Nota 2 <input id="n2" type="text"> <br>
+          <button class="front" onclick="cadastrar()">Cadastrar</button>
+          </div>
+        
+        <span class="close" onclick="this.parentElement.style.display='none'"><b>X</b></span>
+        <!--fechar aba, com classe propria pra o css-->
       </div>
-    </div>
-  </div>  
+      <div id="Turma2" class="tabcontent">
+
+        <h3>Dados</h3>
+        <button class="front" onclick="listarTurma()">Listar</button>
+        <p id="dadosTurma"></p>
+        <p id="resultado"></p>
+        <span class="altera" onclick="alterar()"><b>Alterar Código</b></span>
+        <span class="close" onclick="this.parentElement.style.display='none'"><b>X</b></span>
+      </div>
+    </div><!--aba-->
+  </div><!--container-->
+
 </body>
 
 </html>
-

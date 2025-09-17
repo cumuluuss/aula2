@@ -1,12 +1,18 @@
-class Turmas{
-  constructor (nome, matricula, turma, professor){
-    this.turma = turma;
-    this.nome = nome;
-    this.matricula = matricula;
+class Turma{
+  constructor(codigo, professor){
+    this.codigo = codigo;
     this.professor = professor;
+    this.alunos = [];
   }
-  exibir(){
-    let resp= "Nome: "+this.nome+"<br>Matricula: "+this.matricula+"<br>Turma: "+this.turma+"<br>Professor: "+this.professor;
-    document.getElementById("nomeMatricula").innerHTML = resp;
+  adicionarAluno(aluno){
+    this.alunos.push(aluno);
+  }
+  consultarAluno(nome){
+    for(i in this.alunos){
+      if(this.alunos[i].nome == nome){
+        return this.alunos[i];
+      }
+    }
   }
 }
+
