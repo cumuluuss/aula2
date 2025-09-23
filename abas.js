@@ -12,5 +12,7 @@ function abrirAbas(evt, nomeAba) {
   evt.currentTarget.className += " active";
 }
 
-// Get the element with id="defaultOpen" and click on it
-document.getElementById("defaultOpen").click();
+// Get the element with id="defaultOpen" and click on it after DOM is loaded
+document.addEventListener('DOMContentLoaded', function() {
+  document.getElementById("defaultOpen").click();
+});
