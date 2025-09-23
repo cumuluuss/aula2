@@ -7,13 +7,12 @@
   <title>replit</title>
   <link href="style.css" rel="stylesheet" type="text/css" />
   <link href="styleabas.css" rel="stylesheet" type="text/css" />
-  <script src="turmas.js">  </script>
 </head>
 
 <body>
-
   <script src="aluno.js"></script>
-  <script src="sistema.js">  </script>
+  <script src="turmas.js"></script>
+  <script src="sistema.js"></script>
   <script src="abas.js"></script>
   <div class="container">
     <h1>Sistema Escola</h1>
@@ -34,10 +33,12 @@
         <div class="cadasatro">
           <b>Sistema Escola</b> <br>
           Nome <input id="nome" type="text"> <br>
-
           Nota 1 <input id="n1" type="text"> <br>
           Nota 2 <input id="n2" type="text"> <br>
-          <button class="front" onclick="cadastrar()">Cadastrar</button>
+          Disciplina <input id="disciplina" type="text"> <br>
+          Professor <input id="professor" type="text"> <br>
+          <button class="front" onclick="cadastrar()">Cadastrar Aluno</button>
+          <button class="front" onclick="criarTurma()">Criar Turma</button>
           </div>
 
         <span class="close" onclick="this.parentElement.style.display='none'"><b>X</b></span>
