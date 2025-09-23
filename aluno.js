@@ -1,19 +1,24 @@
 class Aluno{
-    constructor(nome, nota1, nota2){
-      this.nome = nome;
-      this.nota1 = nota1;
-      this.nota2 = nota2;
+construtor(nome,n1,n2){
+  this.nome = nome;
+  this.n1 = n1;
+  this.n2 = n2;
+  }
+  calcularMedia(){
+    return (this.n1 + this.n2)/2;
+  }
+  verificarSituacao(){
+     if(this.calcularMedia()>=6){
+       return "Aprovado";
+     }
+     if(this.calcularMedia()>=4 && this.calcularMedia()<6){
+       return "Recuperação";
+     }
+     if(this.calcularMedia()<4){
+       return "Reprovado";
+     }
     }
-    calcularMedia(){
-      let m = (this.nota1 + this.nota2)/2;
-      return m;  
-    }
-    exibir(){
-      let m = this.calcularMedia();  
-      let resp = "Nome: "+this.nome+" Media: "+m;
-      return resp;
-
-    }
-}
-
-
+  exibir(){
+  return "nome: "+this.nome+"<br>"+" Media: "+ this.calcularMedia();
+  }
+ }
