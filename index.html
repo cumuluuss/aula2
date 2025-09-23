@@ -1,69 +1,61 @@
-
 <!DOCTYPE html>
 <html>
 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
-  <title>Sistema Escola</title>
+  <title>replit</title>
   <link href="style.css" rel="stylesheet" type="text/css" />
   <link href="styleabas.css" rel="stylesheet" type="text/css" />
+  <script src="Turma.js">  </script>
 </head>
 
 <body>
-  <script src="aluno.js"></script>
-  <script src="turmas.js"></script>
-  <script src="sistema.js"></script>
+
+  <script src="Aluno.js"></script>
+  <script src="sistema.js">  </script>
   <script src="abas.js"></script>
-  
   <div class="container">
     <h1>Sistema Escola</h1>
-    
+
+
     <div>
       <br>
-      <h3>Gerenciamento de Turma</h3>
-      
-      <!-- Abas -->
+      Média
+      <!-- Abas  -->
       <div class="tab">
         <button class="tablinks" onclick="abrirAbas(event, 'Turma1')" id="defaultOpen">Cadastro</button>
         <button class="tablinks" onclick="abrirAbas(event,'Turma2')">Listagem</button>
+
       </div>
-      
-      <!-- Conteúdo da aba Cadastro -->
-      <div id="Turma1" class="tabcontent">
-        <h3>Cadastro de Aluno</h3>
-        <div class="cadastro">
-          <label for="nome">Nome:</label>
-          <input id="nome" type="text" placeholder="Digite o nome do aluno"> <br><br>
-          
-          <label for="n1">Nota 1:</label>
-          <input id="n1" type="number" step="0.1" min="0" max="10" placeholder="0.0"> <br><br>
-          
-          <label for="n2">Nota 2:</label>
-          <input id="n2" type="number" step="0.1" min="0" max="10" placeholder="0.0"> <br><br>
-          
-          <button class="btn-primary" onclick="cadastrar()">Cadastrar</button>
-          <button class="btn-secondary" onclick="limparFormulario()">Limpar</button>
-        </div>
-        
-        <span class="close" onclick="this.parentElement.style.display='none'"><b>×</b></span>
+      <!-- Conteudo da aba -->
+      <div id="Turma1" class="tabcontent"><!--o id deve ser igual aa id em abrirAbas-->
+        <h3>Cadastro</h3>
+        <div class="cadasatro">
+          <b>Sistema Escola</b> <br>
+          Nome <input id="nome" type="text"> <br>
+
+          Nota 1 <input id="n1" type="text"> <br>
+          Nota 2 <input id="n2" type="text"> <br>
+          <button class="front" onclick="cadastrar()">Cadastrar</button>
+          </div>
+
+        <span class="close" onclick="this.parentElement.style.display='none'"><b>X</b></span>
+        <!--fechar aba, com classe propria pra o css-->
       </div>
-      
-      <!-- Conteúdo da aba Listagem -->
       <div id="Turma2" class="tabcontent">
-        <h3>Dados da Turma</h3>
+
+        <h3>Dados</h3>
+        <button class="front" onclick="listarTurma()">Listar</button>
         <p id="dadosTurma"></p>
-        
-        <button class="btn-primary" onclick="listarTurma()">Listar Alunos</button>
-        <div id="resultado"></div>
-        
-        <br><br>
-        <span class="btn-edit" onclick="alterar()"><b>Alterar Código da Turma</b></span>
-        <span class="close" onclick="this.parentElement.style.display='none'"><b>×</b></span>
+        <p id="resultado"></p>
+        <span class="altera" onclick="alterar()"><b>Alterar Código</b></span>
+        <span class="close" onclick="this.parentElement.style.display='none'"><b>X</b></span>
       </div>
-    </div>
-  </div>
+    </div><!--aba-->
+  </div><!--container-->
 
 </body>
 
 </html>
+
