@@ -1,5 +1,5 @@
 class Aluno{
-construtor(nome,n1,n2){
+constructor(nome,n1,n2){
   this.nome = nome;
   this.n1 = n1;
   this.n2 = n2;

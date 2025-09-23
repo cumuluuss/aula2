@@ -1,4 +1,4 @@
-class turma{
+class Turma{
   #codigo= "teste";
   disciplina;
   professor;
@@ -13,7 +13,27 @@ class turma{
     return Math.floor(Math.random()*1000);
   }
   
-  consultarAluno(){
+  get codigo(){
+    return this.#codigo;
+  }
+  
+  set codigo(novoCodigo){
+    this.#codigo = novoCodigo;
+  }
+  
+  adicionarAluno(aluno){
+    this.alunos.push(aluno);
+  }
+  
+  exibir(){
+    let lista = "";
+    for(let i = 0; i<this.alunos.length;i++){
+      lista += this.alunos[i].exibir()+"<br>";
+    }
+    return lista;
+  }
+  
+  consultarAluno(nome){
     for(let i = 0; i<this.alunos.length;i++){
       if(this.alunos[i].nome == nome){
       return this.alunos[i].exibir();
