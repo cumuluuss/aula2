@@ -19,6 +19,6 @@ constructor(nome,n1,n2){
      }
     }
   exibir(){
-  return "nome: "+this.nome+"<br>"+" Media: "+ this.calcularMedia();
+  return "Nome: "+this.nome+"<br>"+" Média: "+ this.calcularMedia()+"<br>"+" Situação: "+ this.verificarSituacao()+"<br><br>";
   }
  }
